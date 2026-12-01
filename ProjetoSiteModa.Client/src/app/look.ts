@@ -9,4 +9,4 @@ export interface LookImage {
  ajuste?: string;
 }
 export interface Peca { nome:string; preco:number; }
-export interface Look { id:number; slug:string; nome:string; frase:string; conceito:string; simbolismo:string; cor:string; imagens?:LookImage[]; pecas?:Peca[]; }
+export interface Look { id:number; slug:string; nome:string; frase:string; conceito:string; simbolismo:string; cor:string; imagens?:LookImage[]; pecas?:Peca[]; materiaisTecnicas?:string[]; detalhesConstrucao?:string[]; }
