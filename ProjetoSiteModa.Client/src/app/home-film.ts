@@ -24,8 +24,8 @@ export class HomeFilm {
  readonly reduzirMovimento = this.janela?.matchMedia('(prefers-reduced-motion: reduce)').matches ?? true;
  readonly silenciado = signal(true);
  readonly tocando = signal(false);
- readonly fonte = computed(() => this.mobile() ? 'videos/home/clama-1870-mobile.mp4' : 'videos/home/clama-1806-desktop.mp4');
- readonly poster = computed(() => this.mobile() ? 'videos/home/clama-1870-poster.jpg' : 'videos/home/clama-1806-poster.jpg');
+ readonly fonte = computed(() => this.mobile() ? 'videos/home/clama-1806-mobile.mp4' : 'videos/home/clama-1870-desktop.mp4');
+ readonly poster = computed(() => this.mobile() ? 'videos/home/clama-1806-poster.jpg' : 'videos/home/clama-1870-poster.jpg');
  constructor(){
   const media = this.janela?.matchMedia('(max-width: 750px)');
   const atualizar = () => {this.silenciado.set(true);this.tocando.set(false);this.mobile.set(media?.matches ?? false);};
