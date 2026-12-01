@@ -285,6 +285,16 @@ footer small{padding-top:16px}
  .hero-editorial .hero-phrase{font-size:clamp(32px,3vw,52px)}
  .hero-editorial .hero-intro{text-align:left;margin:24px 0 0;max-width:420px}
 }
+.home-film{padding-bottom:0}
+.home-film h2{margin-bottom:40px}
+.home-film-player{position:relative;max-width:100%;width:100%;background:#171314;overflow:hidden}
+.home-film-player video{display:block;width:100%;height:min(80svh,850px);object-fit:contain}
+.home-film-controls{position:absolute;right:18px;bottom:18px;display:flex;gap:10px}
+.home-film-controls button{display:grid;place-items:center;width:48px;height:48px;padding:12px;border:1px solid #ffffff90;border-radius:50%;background:#171314dd;color:#fff}
+.home-film-controls button:hover{background:#682526}
+.home-film-controls button:focus-visible{outline-color:#fff}
+.home-film-controls svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:750px){.home-film h2{margin-bottom:28px}.home-film-mobile video{height:auto;aspect-ratio:16/9}.home-film-controls{right:10px;bottom:10px;gap:8px}.home-film-controls button{width:44px;height:44px;padding:11px}}
 .home-references{padding-bottom:0}
 .home-references h2{margin-bottom:40px}
 .home-references figure>img{display:block;width:100%;height:auto}
