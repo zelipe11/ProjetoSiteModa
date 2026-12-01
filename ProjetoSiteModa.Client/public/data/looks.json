@@ -80,12 +80,6 @@
         "nome": "Vestido Dor",
         "preco": 10500
       }
-    ],
-    "fichasTecnicas": [
-      {
-        "nome": "Vestido Dor",
-        "src": "fichas-tecnicas/vestido-dor.pdf"
-      }
     ]
   },
   {
@@ -151,12 +145,6 @@
         "nome": "Vestido Danos",
         "preco": 3800
       }
-    ],
-    "fichasTecnicas": [
-      {
-        "nome": "Vestido Danos",
-        "src": "fichas-tecnicas/vestido-danos.pdf"
-      }
     ]
   },
   {
@@ -217,16 +205,6 @@
       {
         "nome": "Calça Culpa",
         "preco": 2700
-      }
-    ],
-    "fichasTecnicas": [
-      {
-        "nome": "Calça Culpa",
-        "src": "fichas-tecnicas/calca-culpa.pdf"
-      },
-      {
-        "nome": "Corset Culpa",
-        "src": "fichas-tecnicas/corset-culpa.pdf"
       }
     ]
   },
@@ -290,16 +268,6 @@
       {
         "nome": "Saia Resistência",
         "preco": 4100
-      }
-    ],
-    "fichasTecnicas": [
-      {
-        "nome": "Corset Resistência",
-        "src": "fichas-tecnicas/corset-resistencia.pdf"
-      },
-      {
-        "nome": "Saia Resistência",
-        "src": "fichas-tecnicas/saia-resistencia.pdf"
       }
     ]
   },
@@ -389,12 +357,6 @@
       {
         "nome": "Vestido Herança",
         "preco": 5500
-      }
-    ],
-    "fichasTecnicas": [
-      {
-        "nome": "Vestido Herança",
-        "src": "fichas-tecnicas/vestido-heranca.pdf"
       }
     ]
   },
@@ -496,20 +458,6 @@
       {
         "nome": "Saia Libertação",
         "preco": 2300
-      }
-    ],
-    "fichasTecnicas": [
-      {
-        "nome": "Casaco Libertação",
-        "src": "fichas-tecnicas/casaco-libertacao.pdf"
-      },
-      {
-        "nome": "Corset Libertação",
-        "src": "fichas-tecnicas/corset-libertacao.pdf"
-      },
-      {
-        "nome": "Saia Libertação",
-        "src": "fichas-tecnicas/saia-libertacao.pdf"
       }
     ]
   }

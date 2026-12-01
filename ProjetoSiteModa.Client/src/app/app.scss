@@ -111,14 +111,6 @@ clama-look-gallery{display:block}
 .detail-product-images{min-width:0}
 .detail-product-prices{padding-top:12px}
 .detail-product-prices h2{font-size:32px;line-height:1.2;letter-spacing:0}
-.technical-sheets{margin-top:32px;border-top:1px solid var(--line);padding-top:24px}
-.technical-sheets>p{font-size:12px;color:var(--muted);margin-top:8px}
-.technical-sheets ul{list-style:none;margin:16px 0 0;padding:0}
-.technical-sheets li{padding:12px 0;border-bottom:1px solid var(--line)}
-.technical-sheets h3{font:500 14px/1.5 Arial,Helvetica,sans-serif}
-.technical-sheet-actions{display:flex;flex-wrap:wrap;gap:8px 24px}
-.technical-sheet-actions a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:12px}
-.technical-sheet-actions a:hover{color:var(--accent)}
 @media(max-width:800px){.detail-product{grid-template-columns:minmax(0,1fr);gap:24px}.detail-product-prices{padding-top:0}}
 .look-gallery.compact{grid-template-columns:minmax(0,1fr);gap:0}
 .compact .gallery-stage{border-radius:9px}
