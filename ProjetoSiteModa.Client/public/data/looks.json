@@ -296,6 +296,18 @@
         "legenda": "Editorial · Costas"
       },
       {
+        "src": "images/clama/resistencia-detalhe-correntes-1600.webp",
+        "srcset": "images/clama/resistencia-detalhe-correntes-640.webp 640w, images/clama/resistencia-detalhe-correntes-1600.webp 1600w",
+        "alt": "Look Resistência da coleção CLAMA: detalhe das correntes, do corset com estampa de jornal e da saia com frases pintadas à mão",
+        "legenda": "Detalhe · Corset e correntes"
+      },
+      {
+        "src": "images/clama/resistencia-retrato-trilhos-1600.webp",
+        "srcset": "images/clama/resistencia-retrato-trilhos-640.webp 640w, images/clama/resistencia-retrato-trilhos-1600.webp 1600w",
+        "alt": "Look Resistência da coleção CLAMA: retrato da modelo junto aos trilhos, com corset estampado, correntes e saia preta com frases",
+        "legenda": "Editorial · Retrato nos trilhos"
+      },
+      {
         "src": "images/looks/resistencia-frente.png",
         "ajuste": "0 1%",
         "alt": "Croqui: Quarto vestido, Resistência: vista de frente com a saia completa",
