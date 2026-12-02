@@ -146,6 +146,12 @@
         "legenda": "Editorial · Detalhe da renda"
       },
       {
+        "src": "images/clama/danos-editorial-trem-1600.webp",
+        "srcset": "images/clama/danos-editorial-trem-640.webp 640w, images/clama/danos-editorial-trem-1600.webp 1600w",
+        "alt": "Look Danos da coleção CLAMA: modelo junto ao trem com vestido branco, mão tridimensional e faixas de renda preta, segurando um buquê",
+        "legenda": "Editorial · Junto ao trem"
+      },
+      {
         "src": "images/looks/danos-frente-costas.jpg",
         "ajuste": "-4% 0",
         "alt": "Croqui: Segundo vestido, Danos: vista de frente",
