@@ -413,6 +413,18 @@
         "legenda": "Editorial · Vestido de perfil"
       },
       {
+        "src": "images/clama/heranca-retrato-trilhos-1600.webp",
+        "srcset": "images/clama/heranca-retrato-trilhos-640.webp 640w, images/clama/heranca-retrato-trilhos-1600.webp 1600w",
+        "alt": "Look Herança da coleção CLAMA: retrato da modelo junto aos trilhos com capa preta e imagem de Maria da Penha no busto",
+        "legenda": "Editorial · Retrato nos trilhos"
+      },
+      {
+        "src": "images/clama/heranca-detalhe-maria-da-penha-1600.webp",
+        "srcset": "images/clama/heranca-detalhe-maria-da-penha-640.webp 640w, images/clama/heranca-detalhe-maria-da-penha-1600.webp 1600w",
+        "alt": "Look Herança da coleção CLAMA: detalhe da imagem de Maria da Penha no vestido e da amarração da capa preta",
+        "legenda": "Detalhe · Maria da Penha"
+      },
+      {
         "src": "images/looks/heranca-frente-costas.jpg",
         "ajuste": "1% 0",
         "alt": "Croqui: Quinto vestido, Herança: vista de frente",
